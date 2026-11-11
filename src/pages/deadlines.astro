@@ -1,0 +1,314 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import data from '@/data/deadlines.json';
+
+const fields = [...new Set(data.conferences.map((c) => c.field))];
+// Escape "<" so the JSON can never close the script tag early.
+const payload = JSON.stringify(data).replace(/</g, '\\u003c');
+---
+
+<Layout
+  title='Conference Deadlines | Jungwon Seo'
+  description='Submission deadlines for ICORE A* computer science conferences.'
+>
+  <section class='mb-12'>
+    <h2 class='text-2xl font-bold mb-2 border-b pb-2'>Conference Deadlines</h2>
+    <p class='opacity-80'>
+      Submission deadlines for the {data.conferences.length} conferences ranked A* in
+      <a class='link' href='https://portal.core.edu.au/conf-ranks/' target='_blank' rel='noopener'>{data.ranking}</a>.
+      Times are shown in your local timezone. Last checked: {data.updated}.
+    </p>
+    <p class='opacity-80 text-sm mt-1'>
+      <span class='badge badge-sm badge-outline border-dashed'>est.</span>
+      marks a date estimated from the previous edition because the call for papers is not out yet.
+      Always confirm on the official site before planning around a date.
+    </p>
+
+    <div class='mt-6 flex flex-col gap-3'>
+      <input
+        id='dl-search'
+        type='search'
+        placeholder='Search conferences'
+        aria-label='Search conferences'
+        class='input input-bordered input-sm w-full sm:max-w-xs'
+      />
+      <div id='dl-fields' class='flex flex-wrap gap-2'>
+        <button type='button' class='btn btn-xs btn-neutral' data-field=''>All</button>
+        {fields.map((f) => (
+          <button type='button' class='btn btn-xs btn-ghost' data-field={f}>{f}</button>
+        ))}
+      </div>
+      <label class='label cursor-pointer justify-start gap-2 p-0 text-sm'>
+        <input id='dl-confirmed' type='checkbox' class='checkbox checkbox-xs' />
+        <span>Only officially announced deadlines</span>
+      </label>
+    </div>
+
+    <p id='dl-count' class='text-sm opacity-70 mt-4'></p>
+    <div id='dl-list' class='grid gap-3 mt-2'>
+      <noscript>This page needs JavaScript to compute the countdowns.</noscript>
+    </div>
+  </section>
+
+  <script type='application/json' id='deadlines-data' set:html={payload} />
+</Layout>
+
+<script>
+  type Deadline = { label: string; date: string; utc_offset: number; predicted: boolean; source?: string | null };
+  type Edition = {
+    year: number;
+    url?: string | null;
+    location?: string | null;
+    conf_start?: string | null;
+    conf_end?: string | null;
+    venue_confirmed?: boolean;
+    deadlines: Deadline[];
+    note?: string;
+  };
+  type Conference = { name: string; full_name: string; field: string; url: string; editions: Edition[] };
+  type Timed = Deadline & { ts: number; year: number; edition: Edition };
+
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  let timer: number | undefined;
+
+  const esc = (s: unknown) =>
+    String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] as string);
+
+  // Only http(s) links are ever rendered.
+  const safeUrl = (u?: string | null) => (u && /^https?:\/\//i.test(u) ? u : '');
+
+  // "YYYY-MM-DD HH:MM" at a fixed UTC offset -> epoch ms
+  function toTs(date: string, offset: number): number {
+    const m = date.match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
+    if (!m) return NaN;
+    const [, y, mo, d, h = '23', mi = '59'] = m;
+    return Date.UTC(+y, +mo - 1, +d, +h, +mi) - offset * 3600_000;
+  }
+
+  function tzLabel(offset: number): string {
+    if (offset === -12) return 'AoE';
+    if (offset === 0) return 'UTC';
+    const abs = Math.abs(offset);
+    const h = Math.floor(abs);
+    const min = Math.round((abs - h) * 60);
+    return `UTC${offset < 0 ? '-' : '+'}${h}${min ? ':' + String(min).padStart(2, '0') : ''}`;
+  }
+
+  const localFmt = new Intl.DateTimeFormat(undefined, {
+    weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit',
+  });
+
+  function origText(d: Deadline): string {
+    const m = d.date.match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}:\d{2}))?/);
+    if (!m) return d.date;
+    return `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}${m[4] ? ' ' + m[4] : ''} ${tzLabel(d.utc_offset)}`;
+  }
+
+  function confDates(e: Edition): string {
+    if (!e.conf_start) return '';
+    const p = (s: string) => s.split('-').map(Number);
+    const [y1, m1, d1] = p(e.conf_start);
+    if (!e.conf_end || e.conf_end === e.conf_start) return `${MONTHS[m1 - 1]} ${d1}, ${y1}`;
+    const [, m2, d2] = p(e.conf_end);
+    return m1 === m2
+      ? `${MONTHS[m1 - 1]} ${d1}–${d2}, ${y1}`
+      : `${MONTHS[m1 - 1]} ${d1} – ${MONTHS[m2 - 1]} ${d2}, ${y1}`;
+  }
+
+  function countdown(ms: number): string {
+    const min = Math.floor(ms / 60_000);
+    const d = Math.floor(min / 1440);
+    const h = Math.floor((min % 1440) / 60);
+    if (d >= 1) return `${d}d ${h}h`;
+    return `${h}h ${min % 60}m`;
+  }
+
+  function urgency(ms: number): string {
+    const days = ms / 86_400_000;
+    if (days < 7) return 'text-error';
+    if (days < 30) return 'text-secondary';
+    return '';
+  }
+
+  // epoch ms -> "YYYY-MM-DD HH:MM" at a fixed UTC offset
+  function fromTs(ts: number, offset: number): string {
+    return new Date(ts + offset * 3600_000).toISOString().slice(0, 16).replace('T', ' ');
+  }
+
+  const YEAR_SHIFT = 364 * 86_400_000; // 52 weeks, so the weekday is preserved
+
+  // Once every listed deadline has passed, estimate the next edition from the newest one
+  // so the page keeps showing something useful between data updates.
+  function estimateNext(c: Conference, now: number): Edition | null {
+    const latest = [...c.editions].sort((a, b) => b.year - a.year)[0];
+    if (!latest || !latest.deadlines.length) return null;
+    for (let k = 1; k <= 3; k++) {
+      const deadlines = latest.deadlines
+        .map((d) => ({ d, ts: toTs(d.date, d.utc_offset) + k * YEAR_SHIFT }))
+        .filter((x) => x.ts > now)
+        .map((x) => ({
+          ...x.d,
+          date: fromTs(x.ts, x.d.utc_offset),
+          predicted: true,
+          source: latest.url || x.d.source,
+        }));
+      if (deadlines.length) {
+        return {
+          year: latest.year + k,
+          deadlines,
+          venue_confirmed: false,
+          note: `Estimated from the ${latest.year} edition; the call for papers was not out when this page was last checked.`,
+        };
+      }
+    }
+    return null;
+  }
+
+  function timeline(c: Conference, now: number): Timed[] {
+    const expand = (e: Edition) =>
+      e.deadlines.map((d) => ({ ...d, ts: toTs(d.date, d.utc_offset), year: e.year, edition: e }));
+    const all = c.editions.flatMap(expand).filter((d) => !Number.isNaN(d.ts));
+    if (!all.some((d) => d.ts > now)) {
+      const est = estimateNext(c, now);
+      if (est) all.push(...expand(est));
+    }
+    return all.sort((a, b) => a.ts - b.ts);
+  }
+
+  function estBadge(d: Deadline): string {
+    return d.predicted
+      ? ' <span class="badge badge-sm badge-outline border-dashed" title="Estimated from the previous edition">est.</span>'
+      : '';
+  }
+
+  function card(c: Conference, now: number): string {
+    const all = timeline(c, now);
+    const future = all.filter((d) => d.ts > now);
+    const past = all.filter((d) => d.ts <= now);
+    const next = future[0];
+    const edition = next?.edition ?? c.editions[0];
+    const link = safeUrl(edition?.url) || safeUrl(c.url);
+    const title = `${esc(c.name)}${edition ? ' ' + edition.year : ''}`;
+    const where = edition
+      ? [confDates(edition), edition.location].filter(Boolean).map(esc).join(' · ')
+      : '';
+
+    const head = `
+      <div class="min-w-0">
+        <h3 class="text-lg font-bold flex flex-wrap items-center gap-2">
+          ${link ? `<a class="link link-hover" href="${esc(link)}" target="_blank" rel="noopener">${title}</a>` : title}
+          <span class="badge badge-sm badge-primary">A*</span>
+          <span class="badge badge-sm badge-ghost">${esc(c.field)}</span>
+        </h3>
+        <p class="text-sm opacity-80">${esc(c.full_name)}</p>
+        ${where ? `<p class="text-sm opacity-70 mt-1">${where}${edition?.venue_confirmed ? '' : ' <span title="Venue or dates not officially confirmed">(tentative)</span>'}</p>` : ''}
+      </div>`;
+
+    // A paper deadline is only open to those who met the abstract/registration deadline before it.
+    const prev = next ? past.filter((d) => d.edition === next.edition).pop() : undefined;
+    const closed =
+      next && prev && next.ts - prev.ts < 15 * 86_400_000 && /abstract|registration|form/i.test(prev.label) && !/abstract|registration|form/i.test(next.label)
+        ? prev
+        : undefined;
+
+    let side: string;
+    if (next) {
+      const src = safeUrl(next.source);
+      side = `
+        <div class="sm:text-right shrink-0">
+          <p class="text-xl font-bold tabular-nums ${urgency(next.ts - now)}" data-ts="${next.ts}">${countdown(next.ts - now)}</p>
+          <p class="text-sm font-semibold">${esc(next.label)}${estBadge(next)}</p>
+          ${closed ? `<p class="text-xs italic opacity-70">${esc(closed.label)} deadline has passed</p>` : ''}
+          <p class="text-sm opacity-80">${esc(localFmt.format(new Date(next.ts)))}</p>
+          <p class="text-xs opacity-60">${esc(origText(next))}${src ? ` · <a class="link" href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ''}</p>
+        </div>`;
+    } else {
+      side = `<div class="sm:text-right shrink-0"><p class="text-sm opacity-60">No upcoming deadline listed</p></div>`;
+    }
+
+    const row = (d: Timed, dim: boolean) => `
+      <li class="flex flex-wrap justify-between gap-x-4 ${dim ? 'opacity-60' : ''}">
+        <span>${esc(c.name)} ${d.year} · ${esc(d.label)}${estBadge(d)}</span>
+        <span class="tabular-nums">${esc(origText(d))}</span>
+      </li>`;
+
+    const later = future.slice(1);
+    const recent = past.slice(-4).reverse();
+    const notes = edition?.note ? [edition.note] : [];
+    const more =
+      later.length || recent.length || notes.length
+        ? `<details class="mt-3 text-sm">
+            <summary class="cursor-pointer opacity-70">${later.length ? `${later.length} more upcoming · ` : ''}details</summary>
+            ${later.length ? `<ul class="mt-2 space-y-1">${later.map((d) => row(d, false)).join('')}</ul>` : ''}
+            ${recent.length ? `<p class="mt-2 text-xs uppercase tracking-wide opacity-60">Past</p><ul class="mt-1 space-y-1">${recent.map((d) => row(d, true)).join('')}</ul>` : ''}
+            ${notes.map((n) => `<p class="mt-2 opacity-70">${esc(n)}</p>`).join('')}
+          </details>`
+        : '';
+
+    return `
+      <article class="p-5 bg-base-200 rounded-xl text-base-content">
+        <div class="flex flex-col sm:flex-row sm:justify-between gap-3">${head}${side}</div>
+        ${more}
+      </article>`;
+  }
+
+  function init() {
+    const el = document.getElementById('deadlines-data');
+    const list = document.getElementById('dl-list');
+    if (!el || !list) return;
+    const data = JSON.parse(el.textContent || '{}') as { conferences: Conference[] };
+    const search = document.getElementById('dl-search') as HTMLInputElement;
+    const confirmed = document.getElementById('dl-confirmed') as HTMLInputElement;
+    const fieldBar = document.getElementById('dl-fields') as HTMLElement;
+    const count = document.getElementById('dl-count') as HTMLElement;
+    let field = '';
+
+    function render() {
+      const now = Date.now();
+      const q = search.value.trim().toLowerCase();
+      const rows = data.conferences
+        .filter((c) => !field || c.field === field)
+        .filter((c) => !q || c.name.toLowerCase().includes(q) || c.full_name.toLowerCase().includes(q))
+        .map((c) => ({ c, next: timeline(c, now).find((d) => d.ts > now) }))
+        .filter((r) => !confirmed.checked || (r.next && !r.next.predicted))
+        .sort((a, b) => (a.next?.ts ?? Infinity) - (b.next?.ts ?? Infinity) || a.c.name.localeCompare(b.c.name));
+      count.textContent = `${rows.length} of ${data.conferences.length} conferences, soonest deadline first`;
+      list.innerHTML = rows.length
+        ? rows.map((r) => card(r.c, now)).join('')
+        : '<p class="opacity-70">No conferences match.</p>';
+    }
+
+    function tick() {
+      const now = Date.now();
+      let expired = false;
+      list!.querySelectorAll<HTMLElement>('[data-ts]').forEach((n) => {
+        const left = Number(n.dataset.ts) - now;
+        if (left <= 0) expired = true;
+        else n.textContent = countdown(left);
+      });
+      if (expired) render();
+    }
+
+    search.addEventListener('input', render);
+    confirmed.addEventListener('change', render);
+    fieldBar.addEventListener('click', (ev) => {
+      const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>('button[data-field]');
+      if (!btn) return;
+      field = btn.dataset.field || '';
+      fieldBar.querySelectorAll('button').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('btn-neutral', on);
+        b.classList.toggle('btn-ghost', !on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      render();
+    });
+
+    render();
+    window.clearInterval(timer);
+    timer = window.setInterval(tick, 60_000);
+  }
+
+  // The site uses Astro's ClientRouter, so run on every page load, not just the first.
+  document.addEventListener('astro:page-load', init);
+</script>

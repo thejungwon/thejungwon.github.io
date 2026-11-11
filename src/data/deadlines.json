@@ -1,0 +1,4181 @@
+{
+  "updated": "2026-11-11",
+  "ranking": "ICORE2026",
+  "conferences": [
+    {
+      "name": "AAAI",
+      "full_name": "AAAI Conference on Artificial Intelligence",
+      "field": "AI",
+      "url": "https://aaai.org/conference/aaai/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-07-20 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-07-27 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+            }
+          ],
+          "note": "AAAI-28 not yet announced on aaai.org; deadlines predicted from AAAI-27 (Tue Jul 21 / Tue Jul 28, 2026) shifted one year to the same weekday."
+        },
+        {
+          "year": 2027,
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "location": "Montreal, Canada",
+          "conf_start": "2027-02-16",
+          "conf_end": "2027-02-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-07-21 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-07-28 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
+            }
+          ],
+          "note": "All main-track deadlines passed."
+        }
+      ]
+    },
+    {
+      "name": "IJCAI",
+      "full_name": "International Joint Conference on Artificial Intelligence",
+      "field": "AI",
+      "url": "https://www.ijcai.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+          "location": "Kyoto, Japan",
+          "conf_start": "2027-08-07",
+          "conf_end": "2027-08-13",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-01-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-01-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/"
+            }
+          ],
+          "note": "Satellite event in Hengqin, China, Aug 15-17, 2027."
+        },
+        {
+          "year": 2026,
+          "url": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/",
+          "location": "Bremen, Germany",
+          "conf_start": "2026-08-15",
+          "conf_end": "2026-08-21",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-01-12 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-01-19 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-main-track/"
+            }
+          ],
+          "note": "Held jointly as IJCAI-ECAI 2026."
+        }
+      ]
+    },
+    {
+      "name": "ACL",
+      "full_name": "Annual Meeting of the Association for Computational Linguistics",
+      "field": "AI",
+      "url": "https://www.aclweb.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://2027.aclweb.org/calls/main/",
+          "location": "Kyoto, Japan",
+          "conf_start": "2027-08-17",
+          "conf_end": "2027-08-22",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "ARR submission",
+              "date": "2027-01-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.aclweb.org/calls/main/"
+            },
+            {
+              "label": "Commitment",
+              "date": "2027-03-13 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2026.aclweb.org/calls/main_conference_papers/"
+            }
+          ],
+          "note": "ARR-based. ARR submission deadline confirmed on the official CFP; commitment deadline is listed as TBA there and is predicted from ACL 2026 (ARR Jan 5 -> commitment Sat Mar 14, 2026). Main conference Aug 20-22; tutorials/workshops Aug 17-19."
+        },
+        {
+          "year": 2026,
+          "url": "https://2026.aclweb.org/calls/main_conference_papers/",
+          "location": "San Diego, CA, USA",
+          "conf_start": "2026-07-02",
+          "conf_end": "2026-07-07",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "ARR submission",
+              "date": "2026-01-05 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.aclweb.org/calls/main_conference_papers/"
+            },
+            {
+              "label": "Commitment",
+              "date": "2026-03-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.aclweb.org/calls/main_conference_papers/"
+            }
+          ],
+          "note": "ARR-based."
+        }
+      ]
+    },
+    {
+      "name": "EMNLP",
+      "full_name": "Conference on Empirical Methods in Natural Language Processing",
+      "field": "AI",
+      "url": "https://www.aclweb.org/portal/acl_sponsored_events",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "ARR submission",
+              "date": "2027-05-24 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2026.emnlp.org/calls/main_conference_papers/"
+            },
+            {
+              "label": "Commitment",
+              "date": "2027-08-01 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2026.emnlp.org/calls/main_conference_papers/"
+            }
+          ],
+          "note": "ARR-based. No EMNLP 2027 site or CFP yet (2027.emnlp.org does not resolve; not listed on aclrollingreview.org/dates). Predicted from EMNLP 2026 (Mon May 25 / Sun Aug 2, 2026). The ACL joint workshop call says EMNLP 2027 is 'tentatively scheduled for early November 2027 and physically held in Mexico or Central America' (https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027) - slightly later than 2026, so deadlines may shift later too."
+        },
+        {
+          "year": 2026,
+          "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+          "location": "Budapest, Hungary",
+          "conf_start": "2026-10-24",
+          "conf_end": "2026-10-29",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "ARR submission",
+              "date": "2026-05-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.emnlp.org/calls/main_conference_papers/"
+            },
+            {
+              "label": "Commitment",
+              "date": "2026-08-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.emnlp.org/calls/main_conference_papers/"
+            }
+          ],
+          "note": "ARR-based. Dates read on the official CFP and aclrollingreview.org/dates; the Budapest location was read from search results (LINGUIST List announcement), not from the official page fetched."
+        }
+      ]
+    },
+    {
+      "name": "ICAPS",
+      "full_name": "International Conference on Automated Planning and Scheduling",
+      "field": "AI",
+      "url": "https://www.icaps-conference.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://icaps27.icaps-conference.org/calls/cfp",
+          "location": "Columbia, SC, USA",
+          "conf_start": "2027-06-27",
+          "conf_end": "2027-07-02",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-12-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icaps27.icaps-conference.org/calls/cfp"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-12-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icaps27.icaps-conference.org/calls/cfp"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "year": 2026,
+          "url": "https://icaps26.icaps-conference.org/calls/cfp",
+          "location": "Dublin, Ireland",
+          "conf_start": "2026-06-27",
+          "conf_end": "2026-07-02",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-12-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icaps26.icaps-conference.org/calls/cfp"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-12-08 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icaps26.icaps-conference.org/calls/cfp"
+            }
+          ],
+          "note": "CFP gives UTC-12 as reference timezone without a clock time; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "KR",
+      "full_name": "International Conference on Principles of Knowledge Representation and Reasoning",
+      "field": "AI",
+      "url": "https://kr.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://kr.org/KR2027/",
+          "location": "Buenos Aires, Argentina",
+          "conf_start": "2027-09-21",
+          "conf_end": "2027-09-24",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-02-07 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://kr.org/KR2026/dates.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-02-12 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://kr.org/KR2026/dates.html"
+            }
+          ],
+          "note": "CFP not yet out (KR 2027 site lists only dates/location; workshops Sep 18-20). Predicted from KR 2026 (Sun Feb 8 / Fri Feb 13, 2026). Low confidence: KR 2027 is in late September, two months later than KR 2026 (July), so the real deadlines may well be 1-2 months later than this prediction."
+        },
+        {
+          "year": 2026,
+          "url": "https://kr.org/KR2026/",
+          "location": "Lisbon, Portugal",
+          "conf_start": "2026-07-20",
+          "conf_end": "2026-07-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-02-08 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kr.org/KR2026/dates.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-02-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kr.org/KR2026/dates.html"
+            }
+          ],
+          "note": "Main track; title and abstract registration then full paper. Dates page gives AoE without a clock time; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "EC",
+      "full_name": "ACM Conference on Economics and Computation",
+      "field": "AI",
+      "url": "https://www.sigecom.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-02-01 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://ec26.sigecom.org/call-for-contributions-acm/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-02-08 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://ec26.sigecom.org/call-for-contributions-acm/"
+            }
+          ],
+          "note": "No EC'27 site or CFP found (ec27.sigecom.org does not resolve; nothing on sigecom.org). Predicted from EC'26 (Mon Feb 2 / Mon Feb 9, 2026). Location and dates unknown."
+        },
+        {
+          "year": 2026,
+          "url": "https://ec26.sigecom.org/call-for-contributions-acm/",
+          "location": "Rome, Italy",
+          "conf_start": "2026-07-06",
+          "conf_end": "2026-07-10",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-02-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://ec26.sigecom.org/call-for-contributions-acm/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-02-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://ec26.sigecom.org/call-for-contributions-acm/"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "ICRA",
+      "full_name": "IEEE International Conference on Robotics and Automation",
+      "field": "AI",
+      "url": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": "Guadalajara, Mexico",
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-09-15 23:59",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://2027.ieee-icra.org/announcements/call-for-technical-papers/"
+            }
+          ],
+          "note": "No ICRA 2028 site or CFP yet. Predicted from ICRA 2027 (originally Sep 15, 2026, extended to Wed Sep 16, 2026 23:59 'PST'). Guadalajara as host city comes only from a host-city press release and aggregators, not an IEEE RAS page; aggregators disagree on dates (May 15-19 vs May 13-17, 2028), so conference dates left null."
+        },
+        {
+          "year": 2027,
+          "url": "https://2027.ieee-icra.org/",
+          "location": "Seoul, South Korea",
+          "conf_start": "2027-05-24",
+          "conf_end": "2027-05-28",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-09-16 23:59",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://2027.ieee-icra.org/announcements/call-for-technical-papers/"
+            }
+          ],
+          "note": "Official page lists 'Sep 16, 2026 (23:59 PST)' marked 'Submission Deadline Extended' (original text said Sep 15, 2026). The site writes 'PST' although Pacific time is on daylight time (UTC-7) in September; UTC-7 used here, literal PST would be UTC-8. Submissions closed."
+        }
+      ]
+    },
+    {
+      "name": "NeurIPS",
+      "full_name": "Conference on Neural Information Processing Systems",
+      "field": "ML",
+      "url": "https://neurips.cc/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": "Europe (city TBA)",
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-05-03 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://neurips.cc/Conferences/2026/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-05-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://neurips.cc/Conferences/2026/Dates"
+            }
+          ],
+          "note": "CFP not yet out (neurips.cc/Conferences/2027 returns 404). Predicted from NeurIPS 2026 (Mon May 4 / Wed May 6, 2026). neurips.cc Future Meetings page lists 2027 only as 'Europe'."
+        },
+        {
+          "year": 2026,
+          "url": "https://neurips.cc/Conferences/2026/CallForPapers",
+          "location": "Sydney, Australia",
+          "conf_start": "2026-12-06",
+          "conf_end": "2026-12-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-05-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://neurips.cc/Conferences/2026/CallForPapers"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-05-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://neurips.cc/Conferences/2026/CallForPapers"
+            }
+          ],
+          "note": "Sydney is the main site (Dec 6-12); satellite sites in Atlanta and Paris (Dec 9-13). Official pages give AoE without a clock time; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "ICML",
+      "full_name": "International Conference on Machine Learning",
+      "field": "ML",
+      "url": "https://icml.cc/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://icml.cc/Conferences/2027",
+          "location": "Rio de Janeiro, Brazil",
+          "conf_start": "2027-07-31",
+          "conf_end": "2027-08-06",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-01-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icml.cc/Conferences/2027/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-01-22 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icml.cc/Conferences/2027/Dates"
+            }
+          ],
+          "note": "Deadlines read on the official ICML 2027 Dates page; the Call for Papers page itself still says 'will be posted here soon', so dates could still be adjusted. AoE without a clock time; 23:59 assumed."
+        },
+        {
+          "year": 2026,
+          "url": "https://icml.cc/Conferences/2026",
+          "location": "Seoul, South Korea",
+          "conf_start": "2026-07-06",
+          "conf_end": "2026-07-11",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-01-23 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icml.cc/Conferences/2026/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-01-28 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icml.cc/Conferences/2026/Dates"
+            }
+          ],
+          "note": "AoE without a clock time on the Dates page; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "ICLR",
+      "full_name": "International Conference on Learning Representations",
+      "field": "ML",
+      "url": "https://iclr.cc/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-09-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://iclr.cc/Conferences/2027/CallForPapers"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-09-24 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://iclr.cc/Conferences/2027/CallForPapers"
+            }
+          ],
+          "note": "ICLR 2028 not yet announced. Predicted from ICLR 2027 (Fri Sep 18 / Fri Sep 25, 2026)."
+        },
+        {
+          "year": 2027,
+          "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+          "location": "California, USA",
+          "conf_start": "2027-04-26",
+          "conf_end": "2027-04-30",
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-09-18 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iclr.cc/Conferences/2027/CallForPapers"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-09-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iclr.cc/Conferences/2027/CallForPapers"
+            }
+          ],
+          "note": "All deadlines passed. Dates Apr 26-30, 2027 are on iclr.cc, but location is given only as 'California' with 'Venue information will be posted here' (a page image is captioned Moscone Center, San Francisco - not stated as the venue). A search snippet of the ICLR 2027 Author Guidelines page showed different dates (Sep 11 / Sep 16); the CFP, Dates and SAC guideline pages all agree on Sep 18 / Sep 25, used here."
+        }
+      ]
+    },
+    {
+      "name": "COLT",
+      "full_name": "Conference on Learning Theory",
+      "field": "ML",
+      "url": "https://learningtheory.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://learningtheory.org/colt2027/cfp.html",
+          "location": "Tokyo, Japan",
+          "conf_start": "2027-06-28",
+          "conf_end": "2027-07-02",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-01-29 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://learningtheory.org/colt2027/cfp.html"
+            }
+          ],
+          "note": "CFP says 'January 29, Anywhere on Earth' without a clock time; 23:59 assumed. No separate abstract deadline."
+        },
+        {
+          "year": 2026,
+          "url": "https://learningtheory.org/colt2026/cfp.html",
+          "location": "San Diego, CA, USA",
+          "conf_start": "2026-06-29",
+          "conf_end": "2026-07-03",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-02-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://learningtheory.org/colt2026/cfp.html"
+            }
+          ],
+          "note": "AoE without a clock time; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "CVPR",
+      "full_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "field": "Vision",
+      "url": "https://cvpr.thecvf.com/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://cvpr.thecvf.com/Conferences/2027",
+          "location": "Seattle, WA, USA",
+          "conf_start": "2027-06-20",
+          "conf_end": "2027-06-25",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-11-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-11-16 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cvpr.thecvf.com/Conferences/2027/Dates"
+            }
+          ],
+          "note": "Official Dates page lists 'Paper Registration Deadline Nov 10 2026 (AoE)' (already passed) and 'Paper submission deadline Nov 16 2026 (AoE)'; supplementary material due Nov 23 2026 AoE. Page gives the day in AoE without a clock time; 23:59 assumed. Workshops/tutorials Jun 20-21, main conference Jun 22-25."
+        },
+        {
+          "year": 2026,
+          "url": "https://cvpr.thecvf.com/Conferences/2026",
+          "location": "Denver, CO, USA",
+          "conf_start": "2026-06-03",
+          "conf_end": "2026-06-07",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-11-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-11-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cvpr.thecvf.com/Conferences/2026/Dates"
+            }
+          ],
+          "note": "Past edition. Dates listed as AoE days; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "ICCV",
+      "full_name": "IEEE/CVF International Conference on Computer Vision",
+      "field": "Vision",
+      "url": "https://iccv.thecvf.com/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://iccv.thecvf.com/Conferences/2027",
+          "location": "Hong Kong, China",
+          "conf_start": "2027-10-03",
+          "conf_end": "2027-10-07",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-01 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://iccv.thecvf.com/Conferences/2025/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-03-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://iccv.thecvf.com/Conferences/2025/Dates"
+            }
+          ],
+          "note": "Paper deadlines not yet published on the ICCV 2027 Dates page. Predicted from ICCV 2025 (registration Mon Mar 3 2025, paper Fri Mar 7 2025, 23:59 HST) shifted to the same weekdays in 2027; AoE assumed since the 2025 HST zone was specific to the Honolulu venue. Venue: Hong Kong Convention and Exhibition Centre. The official site is inconsistent on dates (Dates page: Oct 3-7, 2027; homepage text: Oct 2-8, 2027)."
+        },
+        {
+          "year": 2025,
+          "url": "https://iccv.thecvf.com/Conferences/2025",
+          "location": "Honolulu, HI, USA",
+          "conf_start": "2025-10-19",
+          "conf_end": "2025-10-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-03-03 23:59",
+              "utc_offset": -10,
+              "predicted": false,
+              "source": "https://iccv.thecvf.com/Conferences/2025/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-03-07 23:59",
+              "utc_offset": -10,
+              "predicted": false,
+              "source": "https://iccv.thecvf.com/Conferences/2025/Dates"
+            }
+          ],
+          "note": "Past edition. Deadlines were stated in Hawaii time (HST, UTC-10). 'Abstract' = paper registration deadline."
+        }
+      ]
+    },
+    {
+      "name": "ECCV",
+      "full_name": "European Conference on Computer Vision",
+      "field": "Vision",
+      "url": "https://eccv.ecva.net/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2028-02-24 22:00",
+              "utc_offset": 0,
+              "predicted": true,
+              "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2028-03-02 22:00",
+              "utc_offset": 0,
+              "predicted": true,
+              "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+            }
+          ],
+          "note": "ECCV is biennial (even years); no ECCV 2028 site, location or dates announced yet. Predicted from ECCV 2026 (registration Thu Feb 26 2026, paper Thu Mar 5 2026, 22:00 UTC) shifted to the same weekdays in 2028."
+        },
+        {
+          "year": 2026,
+          "url": "https://eccv.ecva.net/Conferences/2026",
+          "location": "Malmö, Sweden",
+          "conf_start": "2026-09-08",
+          "conf_end": "2026-09-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-02-26 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-03-05 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://eccv.ecva.net/Conferences/2026/Dates"
+            }
+          ],
+          "note": "Past edition. 'Abstract' = paper registration deadline. Times as shown on the official Dates page (10:00 PM UTC)."
+        }
+      ]
+    },
+    {
+      "name": "ACM MM",
+      "full_name": "ACM International Conference on Multimedia",
+      "field": "Vision",
+      "url": "https://acmmm.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://2027.acmmm.org/",
+          "location": "Hong Kong, China",
+          "conf_start": "2027-11-08",
+          "conf_end": "2027-11-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-24 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2026.acmmm.org/site/cfp-guidelines.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-03-31 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2026.acmmm.org/site/cfp-guidelines.html"
+            }
+          ],
+          "note": "CFP not yet out (2027 site says more information will be posted soon). Predicted from ACM MM 2026 (abstract Wed Mar 25 2026, paper Wed Apr 1 2026, 23:59 AoE) shifted to the same weekdays in 2027. Venue (AsiaWorld-Expo, Hong Kong) and dates Nov 8-12, 2027 are from 2027.acmmm.org; acmmm.org still says 'dates to be announced'."
+        },
+        {
+          "year": 2026,
+          "url": "https://2026.acmmm.org/",
+          "location": "Rio de Janeiro, Brazil",
+          "conf_start": "2026-11-10",
+          "conf_end": "2026-11-14",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-03-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.acmmm.org/site/cfp-guidelines.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-04-01 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.acmmm.org/site/cfp-guidelines.html"
+            }
+          ],
+          "note": "Deadlines passed (conference is running Nov 10-14, 2026). Regular/technical papers track."
+        }
+      ]
+    },
+    {
+      "name": "KDD",
+      "full_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "field": "Data",
+      "url": "https://kdd.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+          "location": "San Jose, CA, USA",
+          "conf_start": "2027-08-01",
+          "conf_end": "2027-08-05",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2026-07-19 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2026-07-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2027-01-31 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2027-02-07 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            }
+          ],
+          "note": "Research track. Cycle 1 dates are official (passed). Cycle 2 dates are not yet published; the official CFP only refers to a 'February 2027 deadline'. Predicted from KDD 2026 Cycle 2 (abstract Sun Feb 1 2026, paper Sun Feb 8 2026, AoE) shifted to the same weekdays in 2027."
+        },
+        {
+          "year": 2026,
+          "url": "https://kdd2026.kdd.org/research-track-call-for-papers/",
+          "location": "Jeju, South Korea",
+          "conf_start": "2026-08-09",
+          "conf_end": "2026-08-13",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2025-07-24 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2025-07-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2026-02-01 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2026-02-08 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://kdd2026.kdd.org/research-track-call-for-papers/"
+            }
+          ],
+          "note": "Past edition. Research track, end of day AoE."
+        }
+      ]
+    },
+    {
+      "name": "ICDM",
+      "full_name": "IEEE International Conference on Data Mining",
+      "field": "Data",
+      "url": "https://www.cs.uvm.edu/~icdm/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": "Brisbane, Australia",
+          "conf_start": "2027-11-15",
+          "conf_end": "2027-11-18",
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-06-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://icdm2026.neu.edu.cn/_s271/calls/list.psp"
+            }
+          ],
+          "note": "No official ICDM 2027 site or CFP found. Predicted from ICDM 2026 (Sat Jun 6 2026, 23:59 AoE, no separate abstract deadline) shifted to the same weekday in 2027. Location (Brisbane) and dates (Nov 15-18, 2027) come only from aggregators (beri.net, myhuiban), which also list a Jun 6, 2027 deadline that looks carried over from 2026; none of this is officially confirmed."
+        },
+        {
+          "year": 2026,
+          "url": "https://icdm2026.neu.edu.cn/",
+          "location": "Shenyang, China",
+          "conf_start": "2026-11-12",
+          "conf_end": "2026-11-15",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-06-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icdm2026.neu.edu.cn/_s271/calls/list.psp"
+            }
+          ],
+          "note": "Deadline passed. Research track; official CFP states there is no separate abstract deadline. Mirror site www3.cs.stonybrook.edu/~icdm2026/ was unreachable during this check."
+        }
+      ]
+    },
+    {
+      "name": "ICDE",
+      "full_name": "IEEE International Conference on Data Engineering",
+      "field": "Data",
+      "url": "https://ieee-icde.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Round 1 paper",
+              "date": "2027-06-10 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://icde2027.github.io/cf-research-papers.html"
+            },
+            {
+              "label": "Round 2 paper",
+              "date": "2027-11-10 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://icde2027.github.io/cf-research-papers.html"
+            }
+          ],
+          "note": "No ICDE 2028 site, location or CFP found. Predicted from ICDE 2027 (Round 1 Thu Jun 11 2026, Round 2 Wed Nov 11 2026, 5:00 PM Pacific) shifted to the same weekdays in 2027. Included because ICDE 2027's last deadline falls on the reference date itself."
+        },
+        {
+          "year": 2027,
+          "url": "https://icde2027.github.io/cf-research-papers.html",
+          "location": "Copenhagen, Denmark",
+          "conf_start": "2027-05-17",
+          "conf_end": "2027-05-21",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Round 1 paper",
+              "date": "2026-06-11 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://icde2027.github.io/cf-research-papers.html"
+            },
+            {
+              "label": "Round 2 paper",
+              "date": "2026-11-11 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://icde2027.github.io/cf-research-papers.html"
+            }
+          ],
+          "note": "Two rounds, no separate abstract deadline; all deadlines 5:00 PM Pacific Time. Round 2 closes on 2026-11-11 (the reference date) at 17:00 PST = 2026-11-12 01:00 UTC, so this edition is effectively closing/closed."
+        },
+        {
+          "year": 2026,
+          "url": "https://icde2026.github.io/cf-research-papers.html",
+          "location": "Montréal, Canada",
+          "conf_start": "2026-05-04",
+          "conf_end": "2026-05-08",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Round 1 paper",
+              "date": "2025-06-18 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://icde2026.github.io/cf-research-papers.html"
+            },
+            {
+              "label": "Round 2 paper",
+              "date": "2025-10-27 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://icde2026.github.io/cf-research-papers.html"
+            }
+          ],
+          "note": "Past edition. Two rounds, no separate abstract deadline; 5:00 PM Pacific Time."
+        }
+      ]
+    },
+    {
+      "name": "SIGMOD",
+      "full_name": "ACM SIGMOD International Conference on Management of Data",
+      "field": "Data",
+      "url": "https://sigmod.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": "https://2028.sigmod.org/",
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Round 1 abstract",
+              "date": "2027-01-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 1 paper",
+              "date": "2027-01-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 2 abstract",
+              "date": "2027-04-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 2 paper",
+              "date": "2027-04-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 3 abstract",
+              "date": "2027-07-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 3 paper",
+              "date": "2027-07-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 4 abstract",
+              "date": "2027-10-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 4 paper",
+              "date": "2027-10-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            }
+          ],
+          "note": "2028.sigmod.org is only a placeholder ('check back soon'); no CFP, location or dates yet. Predicted using SIGMOD's fixed calendar pattern (abstract on the 10th, paper on the 17th of Jan/Apr/Jul/Oct, 11:59 PM AoE), which SIGMOD 2026 and 2027 both used, so calendar dates are kept rather than weekdays."
+        },
+        {
+          "year": 2027,
+          "url": "https://2027.sigmod.org/calls_papers_sigmod_research.shtml",
+          "location": "Huntington Beach, CA, USA",
+          "conf_start": "2027-06-13",
+          "conf_end": "2027-06-18",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Round 1 abstract",
+              "date": "2026-01-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 1 paper",
+              "date": "2026-01-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 2 abstract",
+              "date": "2026-04-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 2 paper",
+              "date": "2026-04-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 3 abstract",
+              "date": "2026-07-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 3 paper",
+              "date": "2026-07-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 4 abstract",
+              "date": "2026-10-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            },
+            {
+              "label": "Round 4 paper",
+              "date": "2026-10-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_important_dates.shtml"
+            }
+          ],
+          "note": "All four research-track rounds have passed (last: Oct 17, 2026). Abstract deadline also covers declaration of COIs."
+        }
+      ]
+    },
+    {
+      "name": "VLDB",
+      "full_name": "International Conference on Very Large Data Bases",
+      "field": "Data",
+      "url": "https://vldb.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": "https://vldb.org/2028/",
+          "location": "Marrakech, Morocco",
+          "conf_start": "2028-08-28",
+          "conf_end": "2028-09-01",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Apr 2027 abstract",
+              "date": "2027-03-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Apr 2027 paper",
+              "date": "2027-04-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "May 2027 abstract",
+              "date": "2027-04-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "May 2027 paper",
+              "date": "2027-05-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jun 2027 abstract",
+              "date": "2027-05-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jun 2027 paper",
+              "date": "2027-06-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jul 2027 abstract",
+              "date": "2027-06-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jul 2027 paper",
+              "date": "2027-07-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Aug 2027 abstract",
+              "date": "2027-07-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Aug 2027 paper",
+              "date": "2027-08-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Sep 2027 abstract",
+              "date": "2027-08-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Sep 2027 paper",
+              "date": "2027-09-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Oct 2027 abstract",
+              "date": "2027-09-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Oct 2027 paper",
+              "date": "2027-10-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Nov 2027 abstract",
+              "date": "2027-10-25 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Nov 2027 paper",
+              "date": "2027-11-01 17:00",
+              "utc_offset": -7,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Dec 2027 abstract",
+              "date": "2027-11-25 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Dec 2027 paper",
+              "date": "2027-12-01 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jan 2028 abstract",
+              "date": "2027-12-25 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jan 2028 paper",
+              "date": "2028-01-01 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Feb 2028 abstract",
+              "date": "2028-01-25 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Feb 2028 paper",
+              "date": "2028-02-01 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Mar 2028 abstract",
+              "date": "2028-02-25 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Mar 2028 paper",
+              "date": "2028-03-01 17:00",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://vldb.org/2027/important-dates.html"
+            }
+          ],
+          "note": "Monthly rolling deadlines (PVLDB Vol. 21). Location and conference dates are official, but the VLDB 2028 Important Dates page is 'under construction', so all deadlines are predicted from the VLDB 2027 rule (paper on the 1st of each month Apr-Mar at 5 PM PT, mandatory abstract by the 25th of the previous month). Whether the abstract requirement continues is an assumption."
+        },
+        {
+          "year": 2027,
+          "url": "https://vldb.org/2027/important-dates.html",
+          "location": "Athens, Greece",
+          "conf_start": "2027-08-23",
+          "conf_end": "2027-08-27",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Apr 2026 abstract",
+              "date": "2026-03-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Apr 2026 paper",
+              "date": "2026-04-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "May 2026 abstract",
+              "date": "2026-04-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "May 2026 paper",
+              "date": "2026-05-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jun 2026 abstract",
+              "date": "2026-05-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jun 2026 paper",
+              "date": "2026-06-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jul 2026 abstract",
+              "date": "2026-06-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jul 2026 paper",
+              "date": "2026-07-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Aug 2026 abstract",
+              "date": "2026-07-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Aug 2026 paper",
+              "date": "2026-08-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Sep 2026 abstract",
+              "date": "2026-08-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Sep 2026 paper",
+              "date": "2026-09-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Oct 2026 abstract",
+              "date": "2026-09-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Oct 2026 paper",
+              "date": "2026-10-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Nov 2026 abstract",
+              "date": "2026-10-25 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Nov 2026 paper",
+              "date": "2026-11-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Dec 2026 abstract",
+              "date": "2026-11-25 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Dec 2026 paper",
+              "date": "2026-12-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jan 2027 abstract",
+              "date": "2026-12-25 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Jan 2027 paper",
+              "date": "2027-01-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Feb 2027 abstract",
+              "date": "2027-01-25 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Feb 2027 paper",
+              "date": "2027-02-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Mar 2027 abstract",
+              "date": "2027-02-25 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            },
+            {
+              "label": "Mar 2027 paper",
+              "date": "2027-03-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2027/important-dates.html"
+            }
+          ],
+          "note": "Monthly rolling deadlines (PVLDB Vol. 20): official rule is 'paper on the 1st of every month, April 2026 through March 2027, 5:00 PM Pacific Time' with a mandatory abstract 'by the 25th of the previous month'; individual dates here are expanded from that rule. The official pages give no clock time for the abstract deadline; 17:00 PT assumed. Remaining after 2026-11-11: Dec 1, Jan 1, Feb 1, Mar 1. Also see https://vldb.org/2027/submission-guidelines.html."
+        },
+        {
+          "year": 2026,
+          "url": "https://vldb.org/2026/important-dates.html",
+          "location": "Boston, MA, USA",
+          "conf_start": "2026-08-31",
+          "conf_end": "2026-09-04",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Apr 2025 paper",
+              "date": "2025-04-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "May 2025 paper",
+              "date": "2025-05-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Jun 2025 paper",
+              "date": "2025-06-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Jul 2025 paper",
+              "date": "2025-07-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Aug 2025 paper",
+              "date": "2025-08-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Sep 2025 paper",
+              "date": "2025-09-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Oct 2025 paper",
+              "date": "2025-10-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Nov 2025 paper",
+              "date": "2025-11-01 17:00",
+              "utc_offset": -7,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Dec 2025 paper",
+              "date": "2025-12-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Jan 2026 paper",
+              "date": "2026-01-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Feb 2026 paper",
+              "date": "2026-02-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            },
+            {
+              "label": "Mar 2026 paper",
+              "date": "2026-03-01 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://vldb.org/2026/important-dates.html"
+            }
+          ],
+          "note": "Past edition (PVLDB Vol. 19). Official rule: 'submissions deadline 1st of every month until March 2026, 5 p.m. PT' with submissions opening from March 2025; individual dates expanded from that rule (first deadline Apr 1, 2025 inferred). No abstract deadline was listed for this edition."
+        }
+      ]
+    },
+    {
+      "name": "PODS",
+      "full_name": "ACM Symposium on Principles of Database Systems",
+      "field": "Data",
+      "url": "https://sigmod.org/pods-home/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://2027.sigmod.org/calls_papers_pods_research.shtml",
+          "location": "Huntington Beach, CA, USA",
+          "conf_start": "2027-06-13",
+          "conf_end": "2027-06-18",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2026-05-23 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2026-05-30 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2026-12-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2026-12-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2027.sigmod.org/calls_papers_pods_research.shtml"
+            }
+          ],
+          "note": "Co-located with SIGMOD 2027; conference dates are those of the joint SIGMOD/PODS event. Cycle 2 is still open."
+        },
+        {
+          "year": 2026,
+          "url": "https://2026.sigmod.org/calls_papers_pods_research.shtml",
+          "location": "Bengaluru, India",
+          "conf_start": "2026-05-31",
+          "conf_end": "2026-06-05",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2025-06-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2025-06-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2025-12-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.sigmod.org/calls_papers_pods_research.shtml"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2025-12-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://2026.sigmod.org/calls_papers_pods_research.shtml"
+            }
+          ],
+          "note": "Past edition, co-located with SIGMOD 2026."
+        }
+      ]
+    },
+    {
+      "name": "SIGIR",
+      "full_name": "ACM SIGIR Conference on Research and Development in Information Retrieval",
+      "field": "Data",
+      "url": "https://sigir.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://sigir2027.org/",
+          "location": "San Jose, CA, USA",
+          "conf_start": "2027-07-19",
+          "conf_end": "2027-07-24",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-01-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigir2027.org/pages/submit-tracks.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-01-21 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigir2027.org/pages/submit-tracks.html"
+            }
+          ],
+          "note": "Full papers track. Official site: 'All deadlines are 11:59 pm AoE unless otherwise stated in the track call'. Venue: Signia by Hilton San Jose."
+        },
+        {
+          "year": 2026,
+          "url": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track",
+          "location": "Melbourne, Australia",
+          "conf_start": "2026-07-20",
+          "conf_end": "2026-07-24",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-01-15 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-01-22 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track"
+            }
+          ],
+          "note": "Past edition. Caveat: the official page is JavaScript-rendered and could not be fetched directly; these dates (and the conference dates/location) were read from a search-engine extract of the official full-papers-track page and agree with aggregators (PaperPilot, mldeadlines). 23:59 AoE assumed for the clock time."
+        }
+      ]
+    },
+    {
+      "name": "OSDI",
+      "full_name": "USENIX Symposium on Operating Systems Design and Implementation",
+      "field": "Systems",
+      "url": "https://www.usenix.org/conferences/byname/179",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.usenix.org/conference/osdi27/call-for-papers",
+          "location": "Baltimore, MD, USA",
+          "conf_start": "2027-07-07",
+          "conf_end": "2027-07-09",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-12-01 17:59",
+              "utc_offset": -5,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-12-08 17:59",
+              "utc_offset": -5,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/osdi27/call-for-papers"
+            }
+          ],
+          "note": "Hard deadlines, no extensions (5:59 pm EST)."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.usenix.org/conference/osdi26/call-for-papers",
+          "location": "Seattle, WA, USA",
+          "conf_start": "2026-07-13",
+          "conf_end": "2026-07-15",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-12-04 17:59",
+              "utc_offset": -5,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/osdi26/call-for-papers"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-12-11 17:59",
+              "utc_offset": -5,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/osdi26/call-for-papers"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "SOSP",
+      "full_name": "ACM Symposium on Operating Systems Principles",
+      "field": "Systems",
+      "url": "https://www.sigops.org/sosp/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": "Vancouver, Canada",
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-25 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-03-31 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"
+            }
+          ],
+          "note": "No SOSP 2027 site or CFP found; deadlines predicted from SOSP 2026. Vancouver is mentioned only in a SIGOPS newsletter (https://www.sigops.org/newsletter-issue/3952/); conference dates not announced."
+        },
+        {
+          "year": 2026,
+          "url": "https://sigops.org/s/conferences/sosp/2026/",
+          "location": "Prague, Czechia",
+          "conf_start": "2026-09-29",
+          "conf_end": "2026-10-02",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-03-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-04-01 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sigops.org/s/conferences/sosp/2026/cfp.html"
+            }
+          ],
+          "note": "CFP states the dates as AoE without a time of day; 23:59 assumed. Sept 29 is the workshop day; main conference starts Sept 30."
+        }
+      ]
+    },
+    {
+      "name": "SIGCOMM",
+      "full_name": "ACM SIGCOMM Conference",
+      "field": "Systems",
+      "url": "https://www.sigcomm.org/events/sigcomm-conference",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://conferences.sigcomm.org/sigcomm/2027/",
+          "location": "Bangkok, Thailand",
+          "conf_start": "2027-08-08",
+          "conf_end": "2027-08-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-01-26 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conferences.sigcomm.org/sigcomm/2026/cfp/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-02-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conferences.sigcomm.org/sigcomm/2027/submission/"
+            }
+          ],
+          "note": "Official site confirms only the paper deadline date (Tuesday, February 2, 2027, hard deadline); no time of day or timezone is stated, so 23:59 AoE is assumed from 2026. No abstract-registration deadline is published for 2027; the abstract entry is a guess (one week earlier, as in 2026) and may not exist."
+        },
+        {
+          "year": 2026,
+          "url": "https://conferences.sigcomm.org/sigcomm/2026/",
+          "location": "Denver, CO, USA",
+          "conf_start": "2026-08-17",
+          "conf_end": "2026-08-21",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-01-30 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conferences.sigcomm.org/sigcomm/2026/cfp/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-02-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conferences.sigcomm.org/sigcomm/2026/cfp/"
+            }
+          ],
+          "note": "CFP states AoE without a time of day; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "INFOCOM",
+      "full_name": "IEEE International Conference on Computer Communications",
+      "field": "Systems",
+      "url": "https://infocom.info/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-07-23 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://infocom2027.ieee-infocom.org/call-papers"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-07-30 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://infocom2027.ieee-infocom.org/call-papers"
+            }
+          ],
+          "note": "No INFOCOM 2028 site or CFP yet; predicted from INFOCOM 2027 (same Fridays; 2026 edition used the same pattern)."
+        },
+        {
+          "year": 2027,
+          "url": "https://infocom2027.ieee-infocom.org/",
+          "location": "Honolulu, HI, USA",
+          "conf_start": "2027-05-24",
+          "conf_end": "2027-05-27",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-07-24 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://infocom2027.ieee-infocom.org/call-papers"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-07-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://infocom2027.ieee-infocom.org/call-papers"
+            }
+          ],
+          "note": "All submission deadlines passed; acceptance notification 2026-12-08."
+        }
+      ]
+    },
+    {
+      "name": "MobiCom",
+      "full_name": "ACM International Conference on Mobile Computing and Networking",
+      "field": "Systems",
+      "url": "https://www.sigmobile.org/mobicom/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.sigmobile.org/mobicom/2027/",
+          "location": "Athens, Greece",
+          "conf_start": "2027-10-18",
+          "conf_end": "2027-10-22",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Summer abstract",
+              "date": "2026-08-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"
+            },
+            {
+              "label": "Summer paper",
+              "date": "2026-09-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"
+            },
+            {
+              "label": "Winter abstract",
+              "date": "2027-03-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            },
+            {
+              "label": "Winter paper",
+              "date": "2027-03-12 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            }
+          ],
+          "note": "Summer round passed. Winter round dates are listed as TBD on the official 2027 CFP; predicted from MobiCom 2026 winter round (March 6 / March 13, 2026)."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.sigmobile.org/mobicom/2026/",
+          "location": "Austin, TX, USA",
+          "conf_start": "2026-10-26",
+          "conf_end": "2026-10-30",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Summer abstract",
+              "date": "2025-08-27 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            },
+            {
+              "label": "Summer paper",
+              "date": "2025-09-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            },
+            {
+              "label": "Winter abstract",
+              "date": "2026-03-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            },
+            {
+              "label": "Winter paper",
+              "date": "2026-03-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmobile.org/mobicom/2026/cfp.html"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "PODC",
+      "full_name": "ACM Symposium on Principles of Distributed Computing",
+      "field": "Systems",
+      "url": "https://www.podc.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.podc.org/podc2027/call-for-papers",
+          "location": "Reykjavik, Iceland",
+          "conf_start": "2027-06-21",
+          "conf_end": "2027-06-25",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-02-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.podc.org/podc2026/call-for-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-02-15 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.podc.org/podc2026/call-for-papers/"
+            }
+          ],
+          "note": "PODC 2027 CFP page exists but has no deadlines yet (\"Watch this space\"); predicted from PODC 2026. Venue and dates are official."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.podc.org/podc2026/call-for-papers/",
+          "location": "Egham, United Kingdom",
+          "conf_start": "2026-07-06",
+          "conf_end": "2026-07-10",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-02-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.podc.org/podc2026/call-for-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-02-16 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.podc.org/podc2026/call-for-papers/"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "WWW",
+      "full_name": "The ACM Web Conference",
+      "field": "Systems",
+      "url": "https://www.thewebconf.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www2027.thewebconf.org/research-track-papers/",
+          "location": "Dublin, Ireland",
+          "conf_start": "2027-05-10",
+          "conf_end": "2027-05-14",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Long paper abstract",
+              "date": "2026-10-18 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2027.thewebconf.org/research-track-papers/"
+            },
+            {
+              "label": "Long paper",
+              "date": "2026-10-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2027.thewebconf.org/research-track-papers/"
+            },
+            {
+              "label": "Short paper abstract",
+              "date": "2026-11-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2027.thewebconf.org/research-track-papers/"
+            },
+            {
+              "label": "Short paper",
+              "date": "2026-11-16 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2027.thewebconf.org/research-track-papers/"
+            }
+          ],
+          "note": "Research-track long-paper deadlines have passed. Only the research-track short-paper (4 pages) submission on 2026-11-16 is still open, and its abstract deadline (2026-11-09) has passed. Main conference is May 12-14; May 10-11 are workshops/tutorials."
+        },
+        {
+          "year": 2026,
+          "url": "https://www2026.thewebconf.org/calls/research-tracks.html",
+          "location": "Dubai, United Arab Emirates",
+          "conf_start": "2026-06-29",
+          "conf_end": "2026-07-03",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-09-30 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2026.thewebconf.org/calls/research-tracks.html"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-10-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www2026.thewebconf.org/calls/research-tracks.html"
+            }
+          ],
+          "note": "Conference dates per the official homepage (June 29 - July 3, 2026; originally scheduled for April 13-17, 2026)."
+        }
+      ]
+    },
+    {
+      "name": "IEEE S&P",
+      "full_name": "IEEE Symposium on Security and Privacy",
+      "field": "Security",
+      "url": "https://www.ieee-security.org/TC/SP-Index.html",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://sp2027.ieee-security.org/cfpapers.html",
+          "location": "Montreal, Canada",
+          "conf_start": "2027-05-17",
+          "conf_end": "2027-05-20",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2026-06-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2027.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2026-06-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2027.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2026-11-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2027.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2026-11-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2027.ieee-security.org/cfpapers.html"
+            }
+          ],
+          "note": "Official CFP states 23:59:59 AoE. Cycle 2 abstract registration (mandatory) closed 2026-11-10 AoE; only the Cycle 2 paper deadline remains. No S&P 2028 site exists yet (sp2028.ieee-security.org does not resolve)."
+        },
+        {
+          "year": 2026,
+          "url": "https://sp2026.ieee-security.org/cfpapers.html",
+          "location": "San Francisco, USA",
+          "conf_start": "2026-05-18",
+          "conf_end": "2026-05-21",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 abstract",
+              "date": "2025-05-29 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2026.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2025-06-05 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2026.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 2 abstract",
+              "date": "2025-11-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2026.ieee-security.org/cfpapers.html"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2025-11-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://sp2026.ieee-security.org/cfpapers.html"
+            }
+          ],
+          "note": "Official CFP states 23:59:59 AoE."
+        }
+      ]
+    },
+    {
+      "name": "USENIX Security",
+      "full_name": "USENIX Security Symposium",
+      "field": "Security",
+      "url": "https://www.usenix.org/conferences/byname/108",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
+          "location": "Denver, USA",
+          "conf_start": "2027-08-11",
+          "conf_end": "2027-08-13",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 registration",
+              "date": "2026-08-18 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2026-08-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+            },
+            {
+              "label": "Cycle 2 registration",
+              "date": "2027-01-19 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2027-01-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers"
+            }
+          ],
+          "note": "Dates and AoE timezone read on the official CFP; the time of day was not extracted from the page, 23:59 is assumed (the 2026 CFP states 11:59 pm AoE)."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers",
+          "location": "Baltimore, USA",
+          "conf_start": "2026-08-12",
+          "conf_end": "2026-08-14",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle 1 registration",
+              "date": "2025-08-19 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+            },
+            {
+              "label": "Cycle 1 paper",
+              "date": "2025-08-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+            },
+            {
+              "label": "Cycle 2 registration",
+              "date": "2026-01-29 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+            },
+            {
+              "label": "Cycle 2 paper",
+              "date": "2026-02-05 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "CCS",
+      "full_name": "ACM Conference on Computer and Communications Security",
+      "field": "Security",
+      "url": "https://www.sigsac.org/ccs.html",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.sigsac.org/ccs/CCS2027/",
+          "location": "Atlanta, USA",
+          "conf_start": "2027-10-11",
+          "conf_end": "2027-10-15",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle A abstract",
+              "date": "2027-01-06 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle A paper",
+              "date": "2027-01-13 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle B abstract",
+              "date": "2027-04-21 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle B paper",
+              "date": "2027-04-28 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            }
+          ],
+          "note": "CFP not yet out: the CCS 2027 site shows only 'Coming Soon' with dates and city. Deadlines predicted from CCS 2026 (same weekdays, shifted one year). The first predicted deadline is under two months away, so recheck soon."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+          "location": "The Hague, Netherlands",
+          "conf_start": "2026-11-15",
+          "conf_end": "2026-11-19",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Cycle A abstract",
+              "date": "2026-01-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle A paper",
+              "date": "2026-01-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle B abstract",
+              "date": "2026-04-22 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            },
+            {
+              "label": "Cycle B paper",
+              "date": "2026-04-29 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "NDSS",
+      "full_name": "Network and Distributed System Security Symposium",
+      "field": "Security",
+      "url": "https://www.ndss-symposium.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Summer paper",
+              "date": "2027-05-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+            },
+            {
+              "label": "Fall paper",
+              "date": "2027-08-18 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+            }
+          ],
+          "note": "CFP not yet out (no NDSS 2028 page). Deadlines predicted from NDSS 2027 (same weekdays, shifted one year)."
+        },
+        {
+          "year": 2027,
+          "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
+          "location": "Seoul, South Korea",
+          "conf_start": "2027-03-22",
+          "conf_end": "2027-03-26",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Summer paper",
+              "date": "2026-05-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+            },
+            {
+              "label": "Fall paper",
+              "date": "2026-08-19 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/"
+            }
+          ],
+          "note": "Conference dates include co-located workshops. No separate abstract deadline found on the CFP."
+        }
+      ]
+    },
+    {
+      "name": "CRYPTO",
+      "full_name": "International Cryptology Conference",
+      "field": "Security",
+      "url": "https://www.iacr.org/meetings/crypto/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://crypto.iacr.org/2027/",
+          "location": "Santa Barbara, USA",
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-02-11 23:59",
+              "utc_offset": -8,
+              "predicted": true,
+              "source": "https://crypto.iacr.org/2026/callforpapers.php"
+            }
+          ],
+          "note": "Crypto 2027 site says important dates are 'to be announced soon' and exact conference dates are not yet set (UCSB campus named as venue). Deadline predicted from Crypto 2026 (Thursday, 23:59 US Pacific)."
+        },
+        {
+          "year": 2026,
+          "url": "https://crypto.iacr.org/2026/callforpapers.php",
+          "location": "Santa Barbara, USA",
+          "conf_start": "2026-08-17",
+          "conf_end": "2026-08-20",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-02-12 23:59",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://crypto.iacr.org/2026/callforpapers.php"
+            }
+          ],
+          "note": "Official CFP states 23:59 US Pacific time."
+        }
+      ]
+    },
+    {
+      "name": "EUROCRYPT",
+      "full_name": "International Conference on the Theory and Applications of Cryptographic Techniques",
+      "field": "Security",
+      "url": "https://www.iacr.org/meetings/eurocrypt/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-09-16 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://eurocrypt.iacr.org/2027/callforpapers.php"
+            }
+          ],
+          "note": "No Eurocrypt 2028 site or CFP yet. Deadline predicted from Eurocrypt 2027 (Thursday, shifted one year)."
+        },
+        {
+          "year": 2027,
+          "url": "https://eurocrypt.iacr.org/2027/callforpapers.php",
+          "location": "Eindhoven, Netherlands",
+          "conf_start": "2027-04-11",
+          "conf_end": "2027-04-15",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-09-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://eurocrypt.iacr.org/2027/callforpapers.php"
+            }
+          ],
+          "note": "No separate abstract deadline listed on the CFP."
+        }
+      ]
+    },
+    {
+      "name": "ICSE",
+      "full_name": "International Conference on Software Engineering",
+      "field": "SE/PL",
+      "url": "https://www.icse-conferences.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": "Hawaii, USA",
+          "conf_start": "2028-04-30",
+          "conf_end": "2028-05-06",
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-06-22 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-06-29 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track"
+            }
+          ],
+          "note": "CFP not yet out (conf.researchr.org ICSE 2028 site not public). Deadlines predicted from ICSE 2027 (Tue 23 Jun / Tue 30 Jun 2026) shifted one year; single summer cycle assumed per the steering committee's announcement that the spring deadline is dropped from ICSE 2027 onwards. Hawaii in April 2028 is on the official ICSE steering site; the exact dates 30 Apr - 6 May 2028 and venue (Hilton Waikoloa Village) come only from an aggregator (beri.net) and are unverified."
+        },
+        {
+          "year": 2027,
+          "url": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+          "location": "Dublin, Ireland",
+          "conf_start": "2027-04-25",
+          "conf_end": "2027-05-01",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-06-23 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-06-30 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track"
+            }
+          ],
+          "note": "Single submission cycle (first ICSE without a spring cycle). Abstract was mandatory. All submission deadlines passed; only revision/camera-ready dates remain."
+        }
+      ]
+    },
+    {
+      "name": "FSE",
+      "full_name": "ACM International Conference on the Foundations of Software Engineering",
+      "field": "SE/PL",
+      "url": "https://www.esec-fse.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": "Milan, Italy",
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-10-01 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/track/fse-2027/fse-2027-papers"
+            }
+          ],
+          "note": "CFP not yet out; no edition website. Predicted from FSE 2027's original deadline (Fri 2 Oct 2026) shifted one year. FSE deadlines have moved between years (FSE 2026 was in September 2025), so treat as approximate. Milan is listed on the official esec-fse.org upcoming-events page, but conference dates are not announced."
+        },
+        {
+          "year": 2027,
+          "url": "https://conf.researchr.org/track/fse-2027/fse-2027-papers",
+          "location": "Shenzhen, China",
+          "conf_start": "2027-07-12",
+          "conf_end": "2027-07-16",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-10-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/track/fse-2027/fse-2027-papers"
+            }
+          ],
+          "note": "Official dates table lists Fri 2 Oct 2026; the track page states the deadline was extended by one day to Oct 3 AoE. No separate abstract deadline listed. Deadline passed."
+        }
+      ]
+    },
+    {
+      "name": "ASE",
+      "full_name": "IEEE/ACM International Conference on Automated Software Engineering",
+      "field": "SE/PL",
+      "url": "https://ase-conferences.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-03-25 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/dates/ase-2026"
+            }
+          ],
+          "note": "CFP not yet out; conf.researchr.org ASE 2027 site is not public and ase-conferences.org lists nothing for 2027. Predicted from ASE 2026 (Thu 26 Mar 2026) shifted one year. An unofficial listing site mentions El Paso, USA in late October 2027; unverified, so location left null."
+        },
+        {
+          "year": 2026,
+          "url": "https://conf.researchr.org/track/ase-2026/ase-2026-research-track",
+          "location": "Munich, Germany",
+          "conf_start": "2026-10-12",
+          "conf_end": "2026-10-16",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-03-26 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/dates/ase-2026"
+            }
+          ],
+          "note": "Date read from the official dates page, which shows no separate abstract deadline and does not state a time zone; 23:59 AoE is assumed (ASE convention), not verified. Conference already held."
+        }
+      ]
+    },
+    {
+      "name": "PLDI",
+      "full_name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+      "field": "SE/PL",
+      "url": "https://www.sigplan.org/Conferences/PLDI/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://pldi27.sigplan.org/track/pldi-2027-papers",
+          "location": "Atlanta, Georgia, USA",
+          "conf_start": "2027-06-05",
+          "conf_end": "2027-06-11",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-11-12 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://pldi27.sigplan.org/track/pldi-2027-papers"
+            }
+          ],
+          "note": "Imminent: 11:59 PM Thu 12 Nov 2026 AoE. No separate abstract deadline. Conference dates include co-located events."
+        },
+        {
+          "year": 2026,
+          "url": "https://pldi26.sigplan.org/track/pldi-2026-papers",
+          "location": "Boulder, Colorado, USA",
+          "conf_start": "2026-06-15",
+          "conf_end": "2026-06-19",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2025-11-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://pldi26.sigplan.org/track/pldi-2026-papers"
+            }
+          ],
+          "note": "Conference already held."
+        }
+      ]
+    },
+    {
+      "name": "POPL",
+      "full_name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
+      "field": "SE/PL",
+      "url": "https://www.sigplan.org/Conferences/POPL/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-07-08 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers"
+            }
+          ],
+          "note": "CFP not yet out; no POPL 2028 site found (popl28.sigplan.org unreachable, no researchr page). Predicted from POPL 2027 (Thu 9 Jul 2026) shifted one year. Location and dates not found."
+        },
+        {
+          "year": 2027,
+          "url": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers",
+          "location": "Mexico City, Mexico",
+          "conf_start": "2027-01-10",
+          "conf_end": "2027-01-16",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-07-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers"
+            }
+          ],
+          "note": "Deadline passed. No separate abstract deadline. Conference dates include co-located events."
+        }
+      ]
+    },
+    {
+      "name": "CAV",
+      "full_name": "International Conference on Computer Aided Verification",
+      "field": "SE/PL",
+      "url": "https://i-cav.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://conferences.i-cav.org/2027/cfp/",
+          "location": "Amsterdam, Netherlands",
+          "conf_start": "2027-07-19",
+          "conf_end": "2027-07-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-01-20 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conferences.i-cav.org/2027/cfp/"
+            }
+          ],
+          "note": "Dates are on the official CFP page, though the full call text (categories, formatting, submission site) was not yet posted. No abstract deadline. Conference dates include workshops (19-20 Jul); main conference is 21-23 Jul 2027."
+        },
+        {
+          "year": 2026,
+          "url": "https://conferences.i-cav.org/2026/cfp/",
+          "location": "Lisbon, Portugal",
+          "conf_start": "2026-07-26",
+          "conf_end": "2026-07-29",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-01-28 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conferences.i-cav.org/2026/cfp/"
+            }
+          ],
+          "note": "Part of FLoC 2026; dates shown are the main conference. Page says deadlines are AoE without a clock time; 23:59 assumed. Conference already held."
+        }
+      ]
+    },
+    {
+      "name": "ASPLOS",
+      "full_name": "ACM Conference on Architectural Support for Programming Languages and Operating Systems",
+      "field": "SE/PL",
+      "url": "https://www.asplos-conference.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "April cycle paper",
+              "date": "2027-04-14 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.asplos-conference.org/asplos2027/cfp/"
+            },
+            {
+              "label": "September cycle paper",
+              "date": "2027-09-08 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.asplos-conference.org/asplos2027/cfp/"
+            }
+          ],
+          "note": "No ASPLOS 2028 site or CFP yet. Deadlines predicted from ASPLOS 2027 (same weekdays, shifted one year); cycle structure may change."
+        },
+        {
+          "year": 2027,
+          "url": "https://www.asplos-conference.org/asplos2027/cfp/",
+          "location": "Heraklion, Greece",
+          "conf_start": "2027-04-11",
+          "conf_end": "2027-04-15",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "April cycle paper",
+              "date": "2026-04-15 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.asplos-conference.org/asplos2027/cfp/"
+            },
+            {
+              "label": "September cycle paper",
+              "date": "2026-09-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.asplos-conference.org/asplos2027/cfp/"
+            }
+          ],
+          "note": "CFP gives dates in AoE with no clock time (23:59 assumed) and states there is no separate abstract deadline."
+        }
+      ]
+    },
+    {
+      "name": "SIGMETRICS",
+      "full_name": "ACM SIGMETRICS Conference on Measurement and Modeling of Computer Systems",
+      "field": "SE/PL",
+      "url": "https://www.sigmetrics.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html",
+          "location": "Atlanta, USA",
+          "conf_start": "2027-06-07",
+          "conf_end": "2027-06-10",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Summer abstract",
+              "date": "2026-07-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            },
+            {
+              "label": "Summer paper",
+              "date": "2026-07-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            },
+            {
+              "label": "Fall abstract",
+              "date": "2026-10-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            },
+            {
+              "label": "Fall paper",
+              "date": "2026-10-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            },
+            {
+              "label": "Winter abstract",
+              "date": "2027-01-04 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            },
+            {
+              "label": "Winter paper",
+              "date": "2027-01-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html"
+            }
+          ],
+          "note": "Part of ACM FCRC 2027. Only the Winter cycle remains open."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html",
+          "location": "Ann Arbor, USA",
+          "conf_start": "2026-06-08",
+          "conf_end": "2026-06-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Summer abstract",
+              "date": "2025-07-22 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            },
+            {
+              "label": "Summer paper",
+              "date": "2025-07-29 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            },
+            {
+              "label": "Fall abstract",
+              "date": "2025-10-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            },
+            {
+              "label": "Fall paper",
+              "date": "2025-10-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            },
+            {
+              "label": "Winter abstract",
+              "date": "2026-01-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            },
+            {
+              "label": "Winter paper",
+              "date": "2026-01-13 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.sigmetrics.org/sigmetrics2026/call_for_papers.html"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "ISCA",
+      "full_name": "International Symposium on Computer Architecture",
+      "field": "Architecture",
+      "url": "https://iscaconf.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://iscaconf.org/isca2027/",
+          "location": "Atlanta, GA, USA",
+          "conf_start": "2027-06-05",
+          "conf_end": "2027-06-09",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-11-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iscaconf.org/isca2027/submit/callforpapers.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-11-16 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iscaconf.org/isca2027/submit/callforpapers.php"
+            }
+          ],
+          "note": "Abstract deadline already passed; only the full-paper deadline (for registered abstracts) remains. Co-located with FCRC 2027."
+        },
+        {
+          "year": 2026,
+          "url": "https://iscaconf.org/isca2026/",
+          "location": "Raleigh, NC, USA",
+          "conf_start": "2026-06-27",
+          "conf_end": "2026-07-01",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-11-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iscaconf.org/isca2026/submit/callforpapers.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-11-17 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://iscaconf.org/isca2026/submit/callforpapers.php"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "MICRO",
+      "full_name": "IEEE/ACM International Symposium on Microarchitecture",
+      "field": "Architecture",
+      "url": "https://www.microarch.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-30 23:59",
+              "utc_offset": -4,
+              "predicted": true,
+              "source": "https://www.microarch.org/micro59/submit/papers.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-04-06 23:59",
+              "utc_offset": -4,
+              "predicted": true,
+              "source": "https://www.microarch.org/micro59/submit/papers.php"
+            }
+          ],
+          "note": "No MICRO 2027 (MICRO-60) site or CFP yet; predicted from MICRO 2026 (same Tuesdays, EDT). Location and dates not announced."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.microarch.org/micro59/",
+          "location": "Athens, Greece",
+          "conf_start": "2026-10-31",
+          "conf_end": "2026-11-04",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-03-31 23:59",
+              "utc_offset": -4,
+              "predicted": false,
+              "source": "https://www.microarch.org/micro59/submit/papers.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-04-07 23:59",
+              "utc_offset": -4,
+              "predicted": false,
+              "source": "https://www.microarch.org/micro59/submit/papers.php"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "HPCA",
+      "full_name": "IEEE International Symposium on High-Performance Computer Architecture",
+      "field": "Architecture",
+      "url": "https://hpca-conf.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-07-23 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-07-30 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"
+            }
+          ],
+          "note": "No HPCA 2028 site or CFP yet; predicted from HPCA 2027 (same Fridays)."
+        },
+        {
+          "year": 2027,
+          "url": "https://conf.researchr.org/home/hpca-2027",
+          "location": "Salt Lake City, UT, USA",
+          "conf_start": "2027-03-20",
+          "conf_end": "2027-03-24",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-07-24 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-07-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference"
+            }
+          ],
+          "note": "All submission deadlines passed. Co-located with CGO/PPoPP/CC 2027."
+        }
+      ]
+    },
+    {
+      "name": "DAC",
+      "full_name": "Design Automation Conference",
+      "field": "Architecture",
+      "url": "https://www.dac.com/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.dac.com/2027/program/research-manuscript-submissions",
+          "location": "San Jose, CA, USA",
+          "conf_start": "2027-07-11",
+          "conf_end": "2027-07-14",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-11-11 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://www.dac.com/2027/program/research-manuscript-submissions"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-11-18 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://www.dac.com/2027/program/research-manuscript-submissions"
+            }
+          ],
+          "note": "Research manuscript track. Abstract deadline falls on 2026-11-11 5 PM PST (effectively passed/closing); manuscript deadline 2026-11-18 remains. DAC extended the manuscript deadline by one day last year, so watch the site."
+        },
+        {
+          "year": 2026,
+          "url": "https://dac.com/2026/research-manuscript-submissions",
+          "location": "Long Beach, CA, USA",
+          "conf_start": "2026-07-26",
+          "conf_end": "2026-07-29",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-11-11 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://dac.com/2026/research-manuscript-submissions"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-11-19 17:00",
+              "utc_offset": -8,
+              "predicted": false,
+              "source": "https://dac.com/2026/research-manuscript-submissions"
+            }
+          ],
+          "note": "Manuscript deadline was originally 2025-11-18 and extended to 2025-11-19 5 PM PST."
+        }
+      ]
+    },
+    {
+      "name": "CHI",
+      "full_name": "ACM Conference on Human Factors in Computing Systems",
+      "field": "HCI/Graphics",
+      "url": "https://chi.acm.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": "https://chi2028.acm.org/",
+          "location": "Cape Town, South Africa",
+          "conf_start": "2028-05-08",
+          "conf_end": "2028-05-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-09-09 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://chi2027.acm.org/for-authors/papers/"
+            }
+          ],
+          "note": "CFP not yet out; the CHI 2028 site lists only location and dates. Predicted from CHI 2027 (Thu 2026-09-10 AoE, no abstract deadline) shifted to the same weekday in 2027."
+        },
+        {
+          "year": 2027,
+          "url": "https://chi2027.acm.org/for-authors/papers/",
+          "location": "Pittsburgh, USA",
+          "conf_start": "2027-05-10",
+          "conf_end": "2027-05-14",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-09-10 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://chi2027.acm.org/for-authors/papers/"
+            }
+          ],
+          "note": "No abstract deadline for CHI 2027. Only new-submission deadline has passed; a revise-and-resubmit deadline for already-submitted papers remains on 2026-12-03 AoE (not listed as a deadline here)."
+        }
+      ]
+    },
+    {
+      "name": "UIST",
+      "full_name": "ACM Symposium on User Interface Software and Technology",
+      "field": "HCI/Graphics",
+      "url": "https://uist.acm.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://uist.acm.org/2027/",
+          "location": "Vienna, Austria",
+          "conf_start": "2027-10-26",
+          "conf_end": "2027-10-29",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://uist.acm.org/2027/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-04-07 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://uist.acm.org/2027/"
+            }
+          ],
+          "note": "Days (Abstract March 31, Full paper April 7, supplementary materials April 9) are read from the official UIST 2027 homepage, which gives no year, time or timezone; year 2027 and 23:59 AoE are assumed from the UIST 2026 CFP. Full CFP page not yet published."
+        },
+        {
+          "year": 2026,
+          "url": "https://uist.acm.org/2026/cfp/",
+          "location": "Detroit, USA",
+          "conf_start": "2026-11-02",
+          "conf_end": "2026-11-05",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-03-24 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://uist.acm.org/2026/cfp/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-03-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://uist.acm.org/2026/cfp/"
+            }
+          ],
+          "note": "Supplementary materials (video etc.) were due 2026-04-09 AoE."
+        }
+      ]
+    },
+    {
+      "name": "HRI",
+      "full_name": "ACM/IEEE International Conference on Human-Robot Interaction",
+      "field": "HCI/Graphics",
+      "url": "https://humanrobotinteraction.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-09-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://humanrobotinteraction.org/2027/full-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-09-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://humanrobotinteraction.org/2027/full-papers/"
+            }
+          ],
+          "note": "No HRI 2028 site found (humanrobotinteraction.org/2028/ returns 404); location and dates unknown. Predicted from HRI 2027 dates shifted to the same weekday (Friday) in 2027."
+        },
+        {
+          "year": 2027,
+          "url": "https://humanrobotinteraction.org/2027/full-papers/",
+          "location": "Santa Clara, USA",
+          "conf_start": "2027-03-08",
+          "conf_end": "2027-03-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-09-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://humanrobotinteraction.org/2027/full-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-09-18 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://humanrobotinteraction.org/2027/full-papers/"
+            }
+          ],
+          "note": "Abstract submission was mandatory for full papers."
+        }
+      ]
+    },
+    {
+      "name": "PerCom",
+      "full_name": "IEEE International Conference on Pervasive Computing and Communications",
+      "field": "HCI/Graphics",
+      "url": "https://www.percom.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper registration",
+              "date": "2027-09-10 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.percom.org/call-for-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-09-17 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.percom.org/call-for-papers/"
+            }
+          ],
+          "note": "No PerCom 2028 announcement found; location and dates unknown. Predicted from the final (apparently extended) PerCom 2027 dates shifted to the same weekday; the originally announced 2027 dates were one week earlier, so the initial 2028 CFP may list about 2027-09-03 / 2027-09-10."
+        },
+        {
+          "year": 2027,
+          "url": "https://www.percom.org/call-for-papers/",
+          "location": "Goa, India",
+          "conf_start": "2027-03-08",
+          "conf_end": "2027-03-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper registration",
+              "date": "2026-09-11 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.percom.org/call-for-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-09-18 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.percom.org/call-for-papers/"
+            }
+          ],
+          "note": "The official CFP shows two dates per row (registration: Sep 4 then Sep 11; submission: Sep 11 then Sep 18, all AoE). The later pair is taken as an extension replacing the original pair, but the strikethrough could not be verified in the page markup; third-party trackers still list Sep 4 / Sep 11."
+        }
+      ]
+    },
+    {
+      "name": "SIGGRAPH",
+      "full_name": "ACM SIGGRAPH Conference on Computer Graphics and Interactive Techniques",
+      "field": "HCI/Graphics",
+      "url": "https://www.siggraph.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://s2027.siggraph.org/program/technical-papers/",
+          "location": "Anaheim, USA",
+          "conf_start": "2027-08-08",
+          "conf_end": "2027-08-12",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper form",
+              "date": "2027-01-21 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://s2027.siggraph.org/program/technical-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-01-28 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://s2027.siggraph.org/program/technical-papers/"
+            }
+          ],
+          "note": "Dates listed on the official Technical Papers page; submission system not yet open and full details marked coming soon. Upload deadline (for MD5-checksum submissions) is 2027-01-29 22:00 UTC."
+        },
+        {
+          "year": 2026,
+          "url": "https://s2026.siggraph.org/program/technical-papers/",
+          "location": "Los Angeles, USA",
+          "conf_start": "2026-07-19",
+          "conf_end": "2026-07-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper form",
+              "date": "2026-01-15 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://s2026.siggraph.org/program/technical-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-01-22 22:00",
+              "utc_offset": 0,
+              "predicted": false,
+              "source": "https://s2026.siggraph.org/program/technical-papers/"
+            }
+          ],
+          "note": "Upload deadline (for MD5-checksum submissions) was 2026-01-23 22:00 UTC."
+        }
+      ]
+    },
+    {
+      "name": "SIGGRAPH Asia",
+      "full_name": "ACM SIGGRAPH Asia",
+      "field": "HCI/Graphics",
+      "url": "https://asia.siggraph.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/",
+          "location": "Tokyo, Japan",
+          "conf_start": "2027-11-30",
+          "conf_end": "2027-12-03",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper form",
+              "date": "2027-05-04 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://asia.siggraph.org/2026/submissions/technical-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-05-11 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://asia.siggraph.org/2026/submissions/technical-papers/"
+            }
+          ],
+          "note": "CFP not yet out; only a save-the-date page exists (no 2027 edition site yet). Predicted from SIGGRAPH Asia 2026 dates shifted to the same weekday (Tuesday) in 2027."
+        },
+        {
+          "year": 2026,
+          "url": "https://asia.siggraph.org/2026/submissions/technical-papers/",
+          "location": "Kuala Lumpur, Malaysia",
+          "conf_start": "2026-12-01",
+          "conf_end": "2026-12-04",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper form",
+              "date": "2026-05-05 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://asia.siggraph.org/2026/submissions/technical-papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-05-12 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://asia.siggraph.org/2026/submissions/technical-papers/"
+            }
+          ],
+          "note": "All submission deadlines passed; the conference itself is still upcoming. Upload and conflict-of-interest forms were due 2026-05-13 AoE."
+        }
+      ]
+    },
+    {
+      "name": "ISMAR",
+      "full_name": "IEEE International Symposium on Mixed and Augmented Reality",
+      "field": "HCI/Graphics",
+      "url": "https://www.ismar.net/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://www.ieeeismar.net/2027/",
+          "location": "Kobe, Japan",
+          "conf_start": "2027-10-11",
+          "conf_end": "2027-10-15",
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-03-08 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.ieeeismar.net/2026/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-03-15 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://www.ieeeismar.net/2026/"
+            }
+          ],
+          "note": "CFP not yet out; the 2027 site lists paper deadlines as 'To be announced' and conference dates as to be announced. Kobe is official; Oct 11-15 comes from ismar.net/ismar_future, which says dates may change. Predicted from ISMAR 2026 dates shifted to the same weekday (Monday); the conference is about a week later than in 2026, so deadlines could slip similarly."
+        },
+        {
+          "year": 2026,
+          "url": "https://www.ieeeismar.net/2026/call-for-papers/",
+          "location": "Bari, Italy",
+          "conf_start": "2026-10-05",
+          "conf_end": "2026-10-09",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-03-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.ieeeismar.net/2026/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-03-16 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://www.ieeeismar.net/2026/"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "IEEE VR",
+      "full_name": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+      "field": "HCI/Graphics",
+      "url": "https://ieeevr.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-08-23 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://ieeevr.org/2027/contribute/papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-08-30 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://ieeevr.org/2027/contribute/papers/"
+            }
+          ],
+          "note": "No IEEE VR 2028 site found (ieeevr.org/2028/ returns 404); location and dates unknown. Predicted from IEEE VR 2027 dates shifted to the same weekday (Monday) in 2027."
+        },
+        {
+          "year": 2027,
+          "url": "https://ieeevr.org/2027/contribute/papers/",
+          "location": "Melbourne, Australia",
+          "conf_start": "2027-02-27",
+          "conf_end": "2027-03-03",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-08-24 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://ieeevr.org/2027/contribute/papers/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-08-31 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://ieeevr.org/2027/contribute/papers/"
+            }
+          ],
+          "note": "Abstract was required; deadlines stated as 23:59:59 AoE with no extensions."
+        }
+      ]
+    },
+    {
+      "name": "STOC",
+      "full_name": "ACM Symposium on Theory of Computing",
+      "field": "Theory",
+      "url": "http://acm-stoc.org/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-11-01 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html"
+            }
+          ],
+          "note": "No STOC 2028 site or CFP yet. Predicted from STOC 2027 (Mon 2026-11-02 23:59 AoE) shifted to the same weekday one year later. STOC 2026 used 16:59 EST instead of AoE, so the time of day may differ. A video deadline two weeks later may recur if the 2027 experiment is kept."
+        },
+        {
+          "year": 2027,
+          "url": "https://acm-stoc.org/stoc2027/",
+          "location": "Atlanta, GA, USA",
+          "conf_start": "2027-06-06",
+          "conf_end": "2027-06-11",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-11-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://acm-stoc.org/stoc2027/stoc2027-cfp.html"
+            }
+          ],
+          "note": "Paper deadline has passed. The only remaining deadline is the mandatory 20-30 minute video for already-submitted papers (new in 2027); no new papers can be submitted. Part of FCRC 2027; STOC proper is June 6-10, with a TCS+AI day on June 11."
+        },
+        {
+          "year": 2026,
+          "url": "https://acm-stoc.org/stoc2026/",
+          "location": "Salt Lake City, UT, USA",
+          "conf_start": "2026-06-22",
+          "conf_end": "2026-06-27",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2025-11-04 16:59",
+              "utc_offset": -5,
+              "predicted": false,
+              "source": "https://acm-stoc.org/stoc2026/stoc2026-cfp.html"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. CFP lists June 22-26; the edition homepage lists June 22-27 including an added Saturday workshop day."
+        }
+      ]
+    },
+    {
+      "name": "FOCS",
+      "full_name": "IEEE Symposium on Foundations of Computer Science",
+      "field": "Theory",
+      "url": "https://focs.computer.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-03-31 17:00",
+              "utc_offset": -4,
+              "predicted": true,
+              "source": "https://focs.computer.org/2026/call-for-papers/"
+            }
+          ],
+          "note": "No FOCS 2027 site or CFP yet (focs.computer.org/2027/ returns 404). Predicted from FOCS 2026 (Wed 2026-04-01 17:00 EDT) shifted to the same weekday one year later. Location and dates not announced."
+        },
+        {
+          "year": 2026,
+          "url": "https://focs.computer.org/2026/",
+          "location": "New York City, NY, USA",
+          "conf_start": "2026-11-08",
+          "conf_end": "2026-11-11",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-04-01 17:00",
+              "utc_offset": -4,
+              "predicted": false,
+              "source": "https://focs.computer.org/2026/call-for-papers/"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. No separate abstract deadline."
+        }
+      ]
+    },
+    {
+      "name": "SODA",
+      "full_name": "ACM-SIAM Symposium on Discrete Algorithms",
+      "field": "Theory",
+      "url": "https://www.siam.org/conferences-events/siam-conferences/soda/",
+      "editions": [
+        {
+          "year": 2028,
+          "url": null,
+          "location": null,
+          "conf_start": null,
+          "conf_end": null,
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2027-07-08 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://soda27.hotcrp.com/deadlines"
+            }
+          ],
+          "note": "No SODA 2028 site or CFP found. Predicted from SODA 2027 (Thu 2026-07-09 23:59 AoE) shifted to the same weekday one year later. Location and dates not announced."
+        },
+        {
+          "year": 2027,
+          "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+          "location": "Philadelphia, PA, USA",
+          "conf_start": "2027-01-24",
+          "conf_end": "2027-01-27",
+          "venue_confirmed": false,
+          "deadlines": [
+            {
+              "label": "Paper",
+              "date": "2026-07-09 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://soda27.hotcrp.com/deadlines"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. Deadline read on the official HotCRP site, which shows it as Fri Jul 10, 2026 7:59 AM EDT (equal to Jul 9 23:59 AoE). The SIAM edition page returned HTTP 403 to automated fetches, so location and conference dates come only from aggregators (myhuiban, getpaperpilot); one other aggregator listed a conflicting tentative New Orleans, Jan 10-13. Whether a separate earlier registration deadline existed could not be checked."
+        }
+      ]
+    },
+    {
+      "name": "ICALP",
+      "full_name": "International Colloquium on Automata, Languages, and Programming",
+      "field": "Theory",
+      "url": "https://eatcs.org/index.php/international-colloquium",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://icalp.uj.edu.pl/home/",
+          "location": "Krakow, Poland",
+          "conf_start": "2027-07-05",
+          "conf_end": "2027-07-09",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Track B first round",
+              "date": "2026-09-15 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icalp.uj.edu.pl/track-b/"
+            },
+            {
+              "label": "Abstract",
+              "date": "2027-02-02 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-02-05 23:59",
+              "utc_offset": -12,
+              "predicted": true,
+              "source": "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
+            }
+          ],
+          "note": "New in 2027: Track B has two submission rounds; the first (2026-09-15 AoE) has passed. The main round (only round for Track A, second round for Track B) is listed as 'Submissions TBA' on the official site, so the Abstract and Paper dates are predictions from ICALP 2026 (Tue Feb 3 / Fri Feb 6, 2026) shifted to the same weekdays. Whether a separate abstract registration deadline will exist in 2027 is not known."
+        },
+        {
+          "year": 2026,
+          "url": "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/",
+          "location": "Egham, UK",
+          "conf_start": "2026-07-07",
+          "conf_end": "2026-07-10",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-02-03 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-02-06 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. Official page gives the dates as AoE with no clock time; 23:59 assumed. Hosted by Royal Holloway, University of London (the page names the host, not the city); workshops on July 6."
+        }
+      ]
+    },
+    {
+      "name": "LICS",
+      "full_name": "ACM/IEEE Symposium on Logic in Computer Science",
+      "field": "Theory",
+      "url": "https://lics.siglog.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://lics.siglog.org/lics27/",
+          "location": "Montreal, Canada",
+          "conf_start": "2027-06-21",
+          "conf_end": "2027-06-24",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2027-01-14 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://lics.siglog.org/lics27/cfp.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2027-01-21 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://lics.siglog.org/lics27/cfp.php"
+            }
+          ],
+          "note": "CFP gives the dates as AoE with no clock time; 23:59 assumed. 'Abstract' is the title and short abstract registration. Held at UQAM; workshops June 19-20."
+        },
+        {
+          "year": 2026,
+          "url": "https://lics.siglog.org/lics26/",
+          "location": "Lisbon, Portugal",
+          "conf_start": "2026-07-20",
+          "conf_end": "2026-07-23",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-01-15 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://lics.siglog.org/lics26/cfp.php"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-01-22 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://lics.siglog.org/lics26/cfp.php"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. Part of FLoC 2026. AoE with no clock time on the CFP; 23:59 assumed."
+        }
+      ]
+    },
+    {
+      "name": "SoCG",
+      "full_name": "International Symposium on Computational Geometry",
+      "field": "Theory",
+      "url": "https://www.computational-geometry.org/",
+      "editions": [
+        {
+          "year": 2027,
+          "url": "https://cgweek27.computational-geometry.org/contribute/",
+          "location": "Bengaluru, India",
+          "conf_start": "2027-06-21",
+          "conf_end": "2027-06-25",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2026-11-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cgweek27.computational-geometry.org/contribute/"
+            },
+            {
+              "label": "Paper",
+              "date": "2026-12-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cgweek27.computational-geometry.org/contribute/"
+            }
+          ],
+          "note": "The official page calls the first deadline 'Registration deadline' (paper registration with conflict declaration), labelled 'Abstract' here. Part of CG Week 2027 at the Indian Institute of Science."
+        },
+        {
+          "year": 2026,
+          "url": "https://cgweek26.computational-geometry.org/contribute/",
+          "location": "New Brunswick, NJ, USA",
+          "conf_start": "2026-06-02",
+          "conf_end": "2026-06-05",
+          "venue_confirmed": true,
+          "deadlines": [
+            {
+              "label": "Abstract",
+              "date": "2025-11-25 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cgweek26.computational-geometry.org/downloads/SoCG2026_CFP.pdf"
+            },
+            {
+              "label": "Paper",
+              "date": "2025-12-02 23:59",
+              "utc_offset": -12,
+              "predicted": false,
+              "source": "https://cgweek26.computational-geometry.org/downloads/SoCG2026_CFP.pdf"
+            }
+          ],
+          "note": "Most recent edition with all deadlines passed. Part of CG Week 2026 at Rutgers University."
+        }
+      ]
+    }
+  ]
+}
