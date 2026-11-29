@@ -3,18 +3,19 @@ import Layout from '@/layouts/Layout.astro';
 import data from '@/data/deadlines.json';
 
 const fields = [...new Set(data.conferences.map((c) => c.field))];
+const ranks = [...new Set(data.conferences.map((c) => c.rank))];
 // Escape "<" so the JSON can never close the script tag early.
 const payload = JSON.stringify(data).replace(/</g, '\\u003c');
 ---
 
 <Layout
   title='Conference Deadlines | Jungwon Seo'
-  description='Submission deadlines for ICORE A* computer science conferences.'
+  description='Submission deadlines for ICORE A* and A computer science conferences.'
 >
   <section class='mb-12'>
     <h2 class='text-2xl font-bold mb-2 border-b pb-2'>Conference Deadlines</h2>
     <p class='opacity-80'>
-      Submission deadlines for the {data.conferences.length} conferences ranked A* in
+      Submission deadlines for the {data.conferences.length} conferences ranked {ranks.join(' or ')} in
       <a class='link' href='https://portal.core.edu.au/conf-ranks/' target='_blank' rel='noopener'>{data.ranking}</a>.
       Times are shown in your local timezone. Last checked: {data.updated}.
     </p>
@@ -32,8 +33,16 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
         aria-label='Search conferences'
         class='input input-bordered input-sm w-full sm:max-w-xs'
       />
-      <div id='dl-fields' class='flex flex-wrap gap-2'>
-        <button type='button' class='btn btn-xs btn-neutral' data-field=''>All</button>
+      <div id='dl-ranks' class='flex flex-wrap items-center gap-2'>
+        <span class='text-sm opacity-70'>Rank</span>
+        <button type='button' class='btn btn-xs btn-neutral' data-rank='' aria-pressed='true'>All</button>
+        {ranks.map((r) => (
+          <button type='button' class='btn btn-xs btn-ghost' data-rank={r} aria-pressed='false'>{r}</button>
+        ))}
+      </div>
+      <div id='dl-fields' class='flex flex-wrap items-center gap-2'>
+        <span class='text-sm opacity-70'>Field</span>
+        <button type='button' class='btn btn-xs btn-neutral' data-field='' aria-pressed='true'>All</button>
         {fields.map((f) => (
           <button type='button' class='btn btn-xs btn-ghost' data-field={f}>{f}</button>
         ))}
@@ -65,7 +74,7 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
     deadlines: Deadline[];
     note?: string;
   };
-  type Conference = { name: string; full_name: string; field: string; url: string; editions: Edition[] };
+  type Conference = { name: string; full_name: string; rank: string; field: string; url: string; editions: Edition[] };
   type Timed = Deadline & { ts: number; year: number; edition: Edition };
 
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -197,7 +206,7 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
       <div class="min-w-0">
         <h3 class="text-lg font-bold flex flex-wrap items-center gap-2">
           ${link ? `<a class="link link-hover" href="${esc(link)}" target="_blank" rel="noopener">${title}</a>` : title}
-          <span class="badge badge-sm badge-primary">A*</span>
+          <span class="badge badge-sm ${c.rank === 'A*' ? 'badge-primary' : 'badge-outline badge-primary'}">${esc(c.rank)}</span>
           <span class="badge badge-sm badge-ghost">${esc(c.field)}</span>
         </h3>
         <p class="text-sm opacity-80">${esc(c.full_name)}</p>
@@ -223,7 +232,12 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
           <p class="text-xs opacity-60">${esc(origText(next))}${src ? ` · <a class="link" href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ''}</p>
         </div>`;
     } else {
-      side = `<div class="sm:text-right shrink-0"><p class="text-sm opacity-60">No upcoming deadline listed</p></div>`;
+      // An edition listed without deadlines means the venue takes submissions on a rolling basis.
+      const rolling = edition && edition.deadlines.length === 0;
+      side = `<div class="sm:text-right shrink-0 sm:max-w-xs">
+          <p class="text-sm font-semibold">${rolling ? 'No fixed deadline' : 'No upcoming deadline listed'}</p>
+          ${rolling && edition.note ? `<p class="text-xs opacity-70">${esc(edition.note)}</p>` : ''}
+        </div>`;
     }
 
     const row = (d: Timed, dim: boolean) => `
@@ -261,13 +275,16 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
     const confirmed = document.getElementById('dl-confirmed') as HTMLInputElement;
     const fieldBar = document.getElementById('dl-fields') as HTMLElement;
     const count = document.getElementById('dl-count') as HTMLElement;
+    const rankBar = document.getElementById('dl-ranks') as HTMLElement;
     let field = '';
+    let rank = '';
 
     function render() {
       const now = Date.now();
       const q = search.value.trim().toLowerCase();
       const rows = data.conferences
         .filter((c) => !field || c.field === field)
+        .filter((c) => !rank || c.rank === rank)
         .filter((c) => !q || c.name.toLowerCase().includes(q) || c.full_name.toLowerCase().includes(q))
         .map((c) => ({ c, next: timeline(c, now).find((d) => d.ts > now) }))
         .filter((r) => !confirmed.checked || (r.next && !r.next.predicted))
@@ -291,18 +308,23 @@ const payload = JSON.stringify(data).replace(/</g, '\\u003c');
 
     search.addEventListener('input', render);
     confirmed.addEventListener('change', render);
-    fieldBar.addEventListener('click', (ev) => {
-      const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>('button[data-field]');
-      if (!btn) return;
-      field = btn.dataset.field || '';
-      fieldBar.querySelectorAll('button').forEach((b) => {
-        const on = b === btn;
-        b.classList.toggle('btn-neutral', on);
-        b.classList.toggle('btn-ghost', !on);
-        b.setAttribute('aria-pressed', String(on));
+    // One pressed button per bar; `pick` stores the chosen value.
+    function bindBar(bar: HTMLElement, attr: 'field' | 'rank', pick: (v: string) => void) {
+      bar.addEventListener('click', (ev) => {
+        const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>(`button[data-${attr}]`);
+        if (!btn) return;
+        pick(btn.dataset[attr] || '');
+        bar.querySelectorAll('button').forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle('btn-neutral', on);
+          b.classList.toggle('btn-ghost', !on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        render();
       });
-      render();
-    });
+    }
+    bindBar(fieldBar, 'field', (v) => (field = v));
+    bindBar(rankBar, 'rank', (v) => (rank = v));
 
     render();
     window.clearInterval(timer);
